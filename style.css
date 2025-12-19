@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+}
+h1 {
+    font-size: 2.5rem;
+}
+p {
+    cursor: pointer;
+    padding: 30px;
+    border: solid 2px #222;
+    margin: 30px;
+}
+.container {
+    margin: auto;
+    max-width: 700px;
+    font-size: 1.2rem;
+}
+.first {
+    background-color: blueviolet;
+    color: white
+}
+.second {
+    background-color: darkolivegreen;
+    color: white
+}
+.third {
+    background-color: firebrick;
+    color: white
+}
